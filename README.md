@@ -2,7 +2,7 @@
 
 Collection of Tomy Tutor / Pyuuta software for MiSTer.
 
-[CSDB on Internet Archive](https://archive.org/details/csdb) hosts the software. The CSV lists each file, installation path, size and MD5 checksum.
+[CSDB on Internet Archive](https://archive.org/details/mister-csdb) hosts the software. The CSV lists each file, installation path, size and MD5 checksum.
 
 ### Installation
 
